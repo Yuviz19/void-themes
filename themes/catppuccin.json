@@ -1,5 +1,6 @@
 {
   "name": "Catppuccin",
   "wallpaper_dir": "~/Pictures/Wallpaper_/catppuccin",
-  "color": "fixed"
+  "color": "fixed",
+  "first": "gradient-synth-cat.png"
 }
